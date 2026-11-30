@@ -11,7 +11,6 @@ from discord.ext import commands
 from src.util.database_utils import DBProcedure, checkdbforuser, dbcallprocedure
 
 intents = discord.Intents.default()
-intents.members = True
 
 
 class DTbot(commands.Bot):
