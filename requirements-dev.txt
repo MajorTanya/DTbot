@@ -28,7 +28,7 @@ discord-py==2.7.1
     # via DTbot (pyproject.toml)
 distlib==0.4.4
     # via virtualenv
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   python-discovery
     #   virtualenv
